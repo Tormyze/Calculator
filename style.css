@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Squada+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #2b2b2b;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Squada One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    grid-template-areas:
+        "display display display display"
+        "c sqrt percent divide"
+        "bt7 bt8 bt9 times"
+        "bt4 bt5 bt6 minus"
+        "bt1 bt2 bt3 plus"
+        "bt0 dot equals plus";
+    width: 35vw;
+    height: 55vh;
+    margin: auto;
+    padding: 10px;
+    background-color: #181818;
+    box-shadow: 0 4px #000000e2;
+    border: solid 3px #000000e2;
+    border-radius: 15px;
+}
+
+main div, #display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid 2px #000000e2;
+    background-color: #0b0b0b;
+    color: rgba(255, 255, 255, 0.834);
+}
+
+main div:hover {
+    cursor: pointer;
+    filter: brightness(80%);
+}
+
+#display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: display;
+    border-radius: 7.5px 7.5px 0 0;
+}
+
+#dinp {
+    color: inherit;
+    text-align: right;
+    background-color: inherit;
+    width: 90%;
+    border: none;
+    font-family: "Squada One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#dinp:focus {
+    outline: none;
+}
+
+#dinp::-webkit-inner-spin-button,
+#dinp::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#c {grid-area: c;}
+#sqrt {grid-area: sqrt;}
+#percent {grid-area: percent;}
+#divide {grid-area: divide;}
+
+#bt7 {grid-area: bt7;}
+#bt8 {grid-area: bt8;}
+#bt9 {grid-area: bt9;}
+#times {grid-area: times;}
+
+#bt4 {grid-area: bt4;}
+#bt5 {grid-area: bt5;}
+#bt6 {grid-area: bt6;}
+#minus {grid-area: minus;}
+
+#bt1 {grid-area: bt1;}
+#bt2 {grid-area: bt2;}
+#bt3 {grid-area: bt3;}
+#plus {
+    grid-area: plus;
+    border-radius: 0 0 7.5px 0;
+}
+
+#bt0 {
+    grid-area: bt0;
+    border-radius: 0 0 0 7.5px;
+}
+#dot {grid-area: dot;}
+#equals {grid-area: equals;}
